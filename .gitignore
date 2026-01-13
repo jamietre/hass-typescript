@@ -1,0 +1,7 @@
+hass-token.env
+node_modules
+scripts/**
+dist/
+generated/
+.env
+

@@ -1,0 +1,35 @@
+name: "JavaScript Engine"
+version: "2.0.0"
+slug: jsengine
+description: "Run Home Assistant automations in JavaScript/TypeScript with full type safety"
+url: "https://github.com/jamiebuilds/hass-typescript"
+arch:
+  - aarch64
+  - amd64
+  - armv7
+startup: services
+boot: auto
+init: true
+
+options:
+  hass_token: ""
+  scripts_directory: "/share/jsengine/scripts"
+  log_level: "info"
+  auto_generate_types: true
+  types_output_directory: "/share/jsengine/types"
+
+schema:
+  hass_token: password
+  scripts_directory: str
+  log_level: list(debug|info|warn|error)
+  auto_generate_types: bool
+  types_output_directory: str
+
+homeassistant_api: true
+hassio_api: true
+
+map:
+  - type: share
+    read_only: false
+
+image: "ghcr.io/jamiebuilds/hass-typescript-{arch}"

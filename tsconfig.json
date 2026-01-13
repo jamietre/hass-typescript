@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "module": "commonjs",
+        "outDir": "./dist",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "declaration": true,
+        "sourceMap": true,
+        "moduleResolution": "node",
+        "typeRoots": ["node_modules/@types", "types"]
+    },
+    "include": ["src/**/*.ts", "generated/**/*.ts"],
+    "exclude": ["node_modules"]
+}

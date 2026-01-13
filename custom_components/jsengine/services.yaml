@@ -1,0 +1,9 @@
+reload_scripts:
+  name: Reload Scripts
+  description: Reload all JavaScript automation scripts from the configured directory.
+  fields: {}
+
+regenerate_types:
+  name: Regenerate Types
+  description: Regenerate TypeScript type definitions for all entities and services.
+  fields: {}
