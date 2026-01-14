@@ -1,11 +1,12 @@
 export type LogFn = (...args: any[]) => void;
 
-export const logLevels = ['debug', 'info', 'error'] as const;
+export const logLevels = ['debug', 'info', 'warn', 'error'] as const;
 export type LogLevels = (typeof logLevels)[number];
 
 export type Logger = {
     debug: LogFn;
     info: LogFn;
+    warn: LogFn;
     error: LogFn;
 };
 
@@ -29,6 +30,10 @@ class ConsoleLogger implements Logger {
 
     info(...args: any[]) {
         this.log('info', ...args);
+    }
+
+    warn(...args: any[]) {
+        this.log('warn', ...args);
     }
 
     error(...args: any[]) {

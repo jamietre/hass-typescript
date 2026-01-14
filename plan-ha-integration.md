@@ -2,7 +2,7 @@
 
 ## Summary
 
-Convert homeassistant-jsengine into a Home Assistant add-on with:
+Convert hass-typescript into a Home Assistant add-on with:
 1. **Python Custom Integration** - Registers HA services, provides seamless UX
 2. **Node.js Add-on** - Runs JavaScript engine, executes scripts, manages WebSocket connection
 3. **HACS Support** - Installable via custom repository
@@ -150,7 +150,7 @@ async def async_setup(hass: HomeAssistant, config: dict):
 
 **Directory Structure:**
 ```
-homeassistant-jsengine/
+hass-typescript/
 ├── custom_components/jsengine/  # Python integration
 ├── addon/                       # Add-on files
 │   ├── config.yaml

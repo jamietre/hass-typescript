@@ -121,7 +121,7 @@ The standalone CLI mode is still fully supported! No add-on required.
 ### Install
 
 ```bash
-npm install homeassistant-jsengine
+npm install hass-typescript
 ```
 
 ### Run
@@ -129,7 +129,7 @@ npm install homeassistant-jsengine
 ```bash
 export HASS_TOKEN="your-long-lived-token"
 export HASS_URL="http://homeassistant.local:8123"
-node node_modules/homeassistant-jsengine/dist/index.js ./my-scripts
+node node_modules/hass-typescript/dist/index.js ./my-scripts
 ```
 
 Scripts in `./my-scripts/` will be automatically loaded and monitored for changes.

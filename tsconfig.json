@@ -2,6 +2,7 @@
     "compilerOptions": {
         "target": "es2022",
         "module": "commonjs",
+        "rootDir": "./src",
         "outDir": "./dist",
         "strict": true,
         "esModuleInterop": true,
@@ -10,8 +11,14 @@
         "declaration": true,
         "sourceMap": true,
         "moduleResolution": "node",
+        "resolveJsonModule": true,
         "typeRoots": ["node_modules/@types", "types"]
     },
-    "include": ["src/**/*.ts", "generated/**/*.ts"],
-    "exclude": ["node_modules"]
+    "include": ["src/**/*.ts"],
+    "exclude": [
+        "node_modules",
+        "generated",
+        "src/**/*.test.ts",
+        "src/test/**/*"
+    ]
 }

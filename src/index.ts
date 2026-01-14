@@ -7,6 +7,18 @@ import { loadAddonConfig } from './addon/config-loader';
 import { ServiceAPI } from './addon/service-api';
 import { CacheManager } from './addon/cache-manager';
 
+// Library exports for npm package users
+export { JSEngine } from './engine/js-engine';
+export { TypeGenerator } from './type-generator/index';
+export { HomeAssistant } from './engine/home-assistant';
+export { getLogger } from './logger/logger';
+
+// Type exports
+export type { JsModule, JsModuleConstructor } from './types/jsmodule';
+export type { HaEntity, AnyHaEntity } from './types/ha-types';
+export type { TypeGeneratorOptions } from './type-generator/index';
+export type { Logger } from './logger/logger';
+
 const logger = getLogger({ source: 'main' });
 const isAddonMode = process.env.ADDON_MODE === 'true';
 
@@ -105,5 +117,3 @@ if (require.main === module) {
         process.exit(1);
     });
 }
-
-export = JSEngine;
